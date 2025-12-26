@@ -1,0 +1,12 @@
+.swiper-pagination span {
+    background-color: #00B207 !important;
+    margin-bottom: 60px !important;
+}
+
+.swiper-button-next .next{
+    border: 1px solid #E6E6E6;
+}
+
+.swiper-button-prev .prev{
+    border: 1px solid #E6E6E6;
+}

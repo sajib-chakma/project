@@ -1,20 +1,19 @@
 import React from 'react'
 
-const Select = ({lan,}) => {
-
-  return (
-    <div>
-        <select name="" id="" className='text-gray-scale-gray---500 text-[12px] font-poppins'>
-            {
-                lan?.map((language, index) => {
-                    return(
-                        <option key={index} value="">{language}</option>
-                    )
-                })
-            }
-        </select>
-    </div>
-  )
+const Select = ({ lan }) => {
+	return (
+		<div>
+			<select className='text-[var(--color-gren-gray-scale-700)] font-Poppins text-[12px] bg-transparent outline-none'>
+				{
+					lan?.map((item, index) => (
+						<option key={index} value={item}>
+							{item}
+						</option>
+					))
+				}
+			</select>
+		</div>
+	)
 }
 
-export default Select
+export default Select;
